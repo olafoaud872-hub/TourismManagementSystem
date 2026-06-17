@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BA8F2F76-616A-4A31-8087-A0C4604A7642}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TourismManagementSystem</RootNamespace>
+    <AssemblyName>TourismManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.6.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Booking\FrmAddBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Booking\FrmAddBooking.Designer.cs">
+      <DependentUpon>FrmAddBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Booking\FrmBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Booking\FrmBooking.Designer.cs">
+      <DependentUpon>FrmBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Booking\Popoform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Booking\Popoform.Designer.cs">
+      <DependentUpon>Popoform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Booking\UC_BookingItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Booking\UC_BookingItem.Designer.cs">
+      <DependentUpon>UC_BookingItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClsGlobal.cs" />
+    <Compile Include="Customers\FrmCustomers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customers\FrmCustomers.Designer.cs">
+      <DependentUpon>FrmCustomers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customers\frmQuotas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customers\frmQuotas.Designer.cs">
+      <DependentUpon>frmQuotas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customers\ShowCustomerDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customers\ShowCustomerDetails.Designer.cs">
+      <DependentUpon>ShowCustomerDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customers\UCCustomerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customers\UCCustomerDetails.Designer.cs">
+      <DependentUpon>UCCustomerDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFirstLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFirstLogin.Designer.cs">
+      <DependentUpon>FrmFirstLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmmain2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmmain2.Designer.cs">
+      <DependentUpon>frmmain2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTrips.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTrips.Designer.cs">
+      <DependentUpon>FrmTrips.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Globel\ClsUtil.cs" />
+    <Compile Include="Globel\Validation.cs" />
+    <Compile Include="NewBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewBooking.Designer.cs">
+      <DependentUpon>NewBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Users\ChangePasswordanduserName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\ChangePasswordanduserName.Designer.cs">
+      <DependentUpon>ChangePasswordanduserName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\CtrUserInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Users\CtrUserInfo.Designer.cs">
+      <DependentUpon>CtrUserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\FrmUserDetils.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\FrmUserDetils.Designer.cs">
+      <DependentUpon>FrmUserDetils.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vehcils\FmshowVeichels.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vehcils\FmshowVeichels.Designer.cs">
+      <DependentUpon>FmshowVeichels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vehcils\FrmVeihcels.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vehcils\FrmVeihcels.Designer.cs">
+      <DependentUpon>FrmVeihcels.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Booking\FrmAddBooking.resx">
+      <DependentUpon>FrmAddBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Booking\FrmBooking.resx">
+      <DependentUpon>FrmBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Booking\Popoform.resx">
+      <DependentUpon>Popoform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Booking\UC_BookingItem.resx">
+      <DependentUpon>UC_BookingItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customers\FrmCustomers.resx">
+      <DependentUpon>FrmCustomers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customers\frmQuotas.resx">
+      <DependentUpon>frmQuotas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customers\ShowCustomerDetails.resx">
+      <DependentUpon>ShowCustomerDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customers\UCCustomerDetails.resx">
+      <DependentUpon>UCCustomerDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmFirstLogin.resx">
+      <DependentUpon>FrmFirstLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmmain2.resx">
+      <DependentUpon>frmmain2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTrips.resx">
+      <DependentUpon>FrmTrips.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewBooking.resx">
+      <DependentUpon>NewBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Users\ChangePasswordanduserName.resx">
+      <DependentUpon>ChangePasswordanduserName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\CtrUserInfo.resx">
+      <DependentUpon>CtrUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\FrmUserDetils.resx">
+      <DependentUpon>FrmUserDetils.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vehcils\FmshowVeichels.resx">
+      <DependentUpon>FmshowVeichels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vehcils\FrmVeihcels.resx">
+      <DependentUpon>FrmVeihcels.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="webfonts\fa-brands-400.eot" />
+    <None Include="webfonts\fa-brands-400.ttf" />
+    <None Include="webfonts\fa-brands-400.woff" />
+    <None Include="webfonts\fa-brands-400.woff2" />
+    <None Include="webfonts\fa-regular-400.eot" />
+    <None Include="webfonts\fa-regular-400.ttf" />
+    <None Include="webfonts\fa-regular-400.woff" />
+    <None Include="webfonts\fa-regular-400.woff2" />
+    <None Include="webfonts\fa-solid-900.eot" />
+    <None Include="webfonts\fa-solid-900.ttf" />
+    <None Include="webfonts\fa-solid-900.woff" />
+    <None Include="webfonts\fa-solid-900.woff2" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClsTourismDatabussnis\ClsTourismLayerDatabussnis.csproj">
+      <Project>{8a870118-920e-4009-bbb4-4c9277c322ab}</Project>
+      <Name>ClsTourismLayerDatabussnis</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Whats.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Other 07reg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Rectangle 6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Rectangle 7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\X circle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Rectangle 71.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Other 03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-27_10-51-26.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-27_11-07-23.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-27_11-52-44.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-27_12-01-28.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hand.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\car.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cein.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\woo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\location.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-31_06-29-15.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-31_06-35-12.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\photo_2026-01-27_12-01-281.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mony.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\supler.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\car.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trips.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\custom.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\castom.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\booking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\carr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suplerr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\monyy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector e.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector 4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\all.css" />
+    <Content Include="Content\all.min.css" />
+    <Content Include="Content\brands.css" />
+    <Content Include="Content\brands.min.css" />
+    <Content Include="Content\fontawesome.css" />
+    <Content Include="Content\fontawesome.min.css" />
+    <Content Include="Content\regular.css" />
+    <Content Include="Content\regular.min.css" />
+    <Content Include="Content\solid.css" />
+    <Content Include="Content\solid.min.css" />
+    <Content Include="Content\svg-with-js.css" />
+    <Content Include="Content\svg-with-js.min.css" />
+    <Content Include="Content\v4-shims.css" />
+    <Content Include="Content\v4-shims.min.css" />
+    <None Include="Resources\email.jpg" />
+    <None Include="Resources\phone.png" />
+    <None Include="Resources\nation.png" />
+    <None Include="Resources\date.png" />
+    <None Include="Resources\emaill.png" />
+    <None Include="Resources\userr.png" />
+    <None Include="Resources\Details.png" />
+    <None Include="Resources\bookingg.png" />
+    <None Include="Resources\chevron.jpg" />
+    <None Include="Resources\offess.jpg" />
+    <None Include="Resources\save.png" />
+    <None Include="Resources\close.jpg" />
+    <None Include="Resources\list.png" />
+    <None Include="Resources\notiva.png" />
+    <None Include="Resources\eye.png" />
+    <None Include="Resources\eye1.png" />
+    <None Include="Resources\eyeclose.png" />
+    <None Include="Resources\SignOUT.png" />
+    <Content Include="Scripts\fontawesome\all.js" />
+    <Content Include="Scripts\fontawesome\all.min.js" />
+    <Content Include="Scripts\fontawesome\brands.js" />
+    <Content Include="Scripts\fontawesome\brands.min.js" />
+    <Content Include="Scripts\fontawesome\conflict-detection.js" />
+    <Content Include="Scripts\fontawesome\conflict-detection.min.js" />
+    <Content Include="Scripts\fontawesome\fontawesome.js" />
+    <Content Include="Scripts\fontawesome\fontawesome.min.js" />
+    <Content Include="Scripts\fontawesome\regular.js" />
+    <Content Include="Scripts\fontawesome\regular.min.js" />
+    <Content Include="Scripts\fontawesome\solid.js" />
+    <Content Include="Scripts\fontawesome\solid.min.js" />
+    <Content Include="Scripts\fontawesome\v4-shims.js" />
+    <Content Include="Scripts\fontawesome\v4-shims.min.js" />
+    <Content Include="webfonts\fa-brands-400.svg" />
+    <Content Include="webfonts\fa-regular-400.svg" />
+    <Content Include="webfonts\fa-solid-900.svg" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
